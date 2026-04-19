@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/codeforce_analyser/static/css/main.d9bb81e2.css",
+    "main.js": "/codeforce_analyser/static/js/main.90217e6a.js",
+    "index.html": "/codeforce_analyser/index.html",
+    "main.d9bb81e2.css.map": "/codeforce_analyser/static/css/main.d9bb81e2.css.map",
+    "main.90217e6a.js.map": "/codeforce_analyser/static/js/main.90217e6a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d9bb81e2.css",
+    "static/js/main.90217e6a.js"
+  ]
+}
